@@ -99,9 +99,15 @@ Therefore, gross profit comparisons should not be interpreted as complete net pr
 
 ## 7. Project Files
 
-The `capstone project` folder contains selected SQL analysis scripts and the Q10 business recommendation memo.
+### Excel Documentation
+- [Data Quality Scorecard](Scorecard.xlsx)
+- [Data Cleaning Log](Cleaning_Log.xlsx)
 
-The original Excel workbook and raw customer-level datasets are not included in this public repository to protect data privacy.
+### SQL Analysis
+- [View SQL analysis files](capstone%20project/)
+
+### Business Report
+- [Q10 – App vs Aggregator Profitability Memo](capstone%20project/Q10_memo.pdf)
 
 ## 8. Learning Outcomes
 
