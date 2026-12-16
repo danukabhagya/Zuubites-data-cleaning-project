@@ -1,6 +1,12 @@
-# Zuubites-data-cleaning-project
-Data cleaning and preparation using Microsoft Excel and SQL Server.
-# ZuuBites – Data Cleaning & Business Analytics Project
+# ZuuBites – End-to-End Data Analytics Capstone Project
+
+**Course:** Zero to Data Analyst: Data Foundations – Zuu Crew
+
+**Project Type:** Academic Capstone Project
+
+**Tools:** Microsoft Excel | SQL Server | SQL Server Management Studio (SSMS)
+
+This project focuses on analysing restaurant operations data for ZuuBites, a Sri Lankan cloud-kitchen business. It covers data cleaning, data quality assessment, SQL-based business analysis, Excel dashboard development, and data-driven business recommendations.
 
 ## 1. Project Overview
 
