@@ -114,7 +114,10 @@ Through this project, I gained practical experience in:
 - Communicating analytical findings.
 - Making evidence-based business recommendations.
 
-## 9. Author
+## 9. Dashboard Preview
+![ZuuBites Operations Dashboard](capstone%20project/zuubites-dashboard.png)
+
+## 10. Author
 
 **Dhanuka Bhagya**
 
